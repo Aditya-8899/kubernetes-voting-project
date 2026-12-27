@@ -190,3 +190,5 @@ Project: Kubernetes Cats vs Dogs Voting Application
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository and give it a star!
+
+![image alg](https://github.com/Aditya-8899/kubernetes-voting-project/blob/d04f94f02c1c627de77446ecd1afd4753f6ae187/image.png)
