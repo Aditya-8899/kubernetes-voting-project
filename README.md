@@ -193,3 +193,4 @@ Project: Kubernetes Cats vs Dogs Voting Application
 
 ![image alg](https://github.com/Aditya-8899/kubernetes-voting-project/blob/d04f94f02c1c627de77446ecd1afd4753f6ae187/image.png)
 ![image alg](https://github.com/Aditya-8899/kubernetes-voting-project/blob/main/Screenshot%202026-12-27%20214247.png?raw=true)
+![image alg](https://github.com/Aditya-8899/kubernetes-voting-project/blob/main/image.png?raw=true)
